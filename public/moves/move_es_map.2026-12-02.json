@@ -181,6 +181,10 @@
       "mega-dimension": {
         "machine": "tm108",
         "machine_es": "MT108"
+      },
+      "legends-za": {
+        "machine": "tm108",
+        "machine_es": "MT108"
       }
     }
   },
@@ -319,6 +323,10 @@
         "machine_es": "MT57"
       },
       "mega-dimension": {
+        "machine": "tm116",
+        "machine_es": "MT116"
+      },
+      "legends-za": {
         "machine": "tm116",
         "machine_es": "MT116"
       }
@@ -754,6 +762,10 @@
         "machine_es": "MT02"
       },
       "mega-dimension": {
+        "machine": "tm145",
+        "machine_es": "MT145"
+      },
+      "legends-za": {
         "machine": "tm145",
         "machine_es": "MT145"
       }
@@ -2773,6 +2785,10 @@
     "efectoMovEN": "Puts the target to sleep.",
     "machinesByGroup": {
       "mega-dimension": {
+        "machine": "tm111",
+        "machine_es": "MT111"
+      },
+      "legends-za": {
         "machine": "tm111",
         "machine_es": "MT111"
       }
@@ -5057,6 +5073,10 @@
       "mega-dimension": {
         "machine": "tm151",
         "machine_es": "MT151"
+      },
+      "legends-za": {
+        "machine": "tm151",
+        "machine_es": "MT151"
       }
     }
   },
@@ -5924,6 +5944,10 @@
         "machine_es": "MT27"
       },
       "mega-dimension": {
+        "machine": "tm154",
+        "machine_es": "MT154"
+      },
+      "legends-za": {
         "machine": "tm154",
         "machine_es": "MT154"
       }
@@ -6824,6 +6848,10 @@
         "machine_es": "MT31"
       },
       "mega-dimension": {
+        "machine": "tm125",
+        "machine_es": "MT125"
+      },
+      "legends-za": {
         "machine": "tm125",
         "machine_es": "MT125"
       }
@@ -8718,6 +8746,10 @@
       "mega-dimension": {
         "machine": "tm146",
         "machine_es": "MT146"
+      },
+      "legends-za": {
+        "machine": "tm146",
+        "machine_es": "MT146"
       }
     }
   },
@@ -9177,6 +9209,10 @@
       "mega-dimension": {
         "machine": "tm127",
         "machine_es": "MT127"
+      },
+      "legends-za": {
+        "machine": "tm127",
+        "machine_es": "MT127"
       }
     }
   },
@@ -9438,6 +9474,10 @@
         "machine_es": "MT43"
       },
       "mega-dimension": {
+        "machine": "tm153",
+        "machine_es": "MT153"
+      },
+      "legends-za": {
         "machine": "tm153",
         "machine_es": "MT153"
       }
@@ -10586,6 +10626,10 @@
         "machine_es": "DT19"
       },
       "mega-dimension": {
+        "machine": "tm147",
+        "machine_es": "MT147"
+      },
+      "legends-za": {
         "machine": "tm147",
         "machine_es": "MT147"
       }
@@ -13336,6 +13380,10 @@
       "mega-dimension": {
         "machine": "tm122",
         "machine_es": "MT122"
+      },
+      "legends-za": {
+        "machine": "tm122",
+        "machine_es": "MT122"
       }
     }
   },
@@ -13428,6 +13476,10 @@
         "machine_es": "MT87"
       },
       "mega-dimension": {
+        "machine": "tm139",
+        "machine_es": "MT139"
+      },
+      "legends-za": {
         "machine": "tm139",
         "machine_es": "MT139"
       }
@@ -15983,6 +16035,10 @@
       "mega-dimension": {
         "machine": "tm120",
         "machine_es": "MT120"
+      },
+      "legends-za": {
+        "machine": "tm120",
+        "machine_es": "MT120"
       }
     }
   },
@@ -16455,6 +16511,10 @@
       "mega-dimension": {
         "machine": "tm141",
         "machine_es": "MT141"
+      },
+      "legends-za": {
+        "machine": "tm141",
+        "machine_es": "MT141"
       }
     }
   },
@@ -16922,6 +16982,10 @@
       "mega-dimension": {
         "machine": "tm121",
         "machine_es": "MT121"
+      },
+      "legends-za": {
+        "machine": "tm121",
+        "machine_es": "MT121"
       }
     }
   },
@@ -17230,6 +17294,10 @@
         "machine_es": "MT25"
       },
       "mega-dimension": {
+        "machine": "tm109",
+        "machine_es": "MT109"
+      },
+      "legends-za": {
         "machine": "tm109",
         "machine_es": "MT109"
       }
@@ -19327,6 +19395,10 @@
       "mega-dimension": {
         "machine": "tm133",
         "machine_es": "MT133"
+      },
+      "legends-za": {
+        "machine": "tm133",
+        "machine_es": "MT133"
       }
     }
   },
@@ -19619,6 +19691,10 @@
       "mega-dimension": {
         "machine": "tm123",
         "machine_es": "MT123"
+      },
+      "legends-za": {
+        "machine": "tm123",
+        "machine_es": "MT123"
       }
     }
   },
@@ -19722,6 +19798,10 @@
       "mega-dimension": {
         "machine": "tm158",
         "machine_es": "MT158"
+      },
+      "legends-za": {
+        "machine": "tm158",
+        "machine_es": "MT158"
       }
     }
   },
@@ -19778,6 +19858,10 @@
         "machine_es": "MT154"
       },
       "mega-dimension": {
+        "machine": "tm159",
+        "machine_es": "MT159"
+      },
+      "legends-za": {
         "machine": "tm159",
         "machine_es": "MT159"
       }
@@ -20420,6 +20504,10 @@
       "mega-dimension": {
         "machine": "tm117",
         "machine_es": "MT117"
+      },
+      "legends-za": {
+        "machine": "tm117",
+        "machine_es": "MT117"
       }
     }
   },
@@ -20754,6 +20842,10 @@
       "mega-dimension": {
         "machine": "tm118",
         "machine_es": "MT118"
+      },
+      "legends-za": {
+        "machine": "tm118",
+        "machine_es": "MT118"
       }
     }
   },
@@ -20952,6 +21044,10 @@
       "mega-dimension": {
         "machine": "tm155",
         "machine_es": "MT155"
+      },
+      "legends-za": {
+        "machine": "tm155",
+        "machine_es": "MT155"
       }
     }
   },
@@ -21012,6 +21108,10 @@
         "machine_es": "MT209"
       },
       "mega-dimension": {
+        "machine": "tm140",
+        "machine_es": "MT140"
+      },
+      "legends-za": {
         "machine": "tm140",
         "machine_es": "MT140"
       }
@@ -21278,6 +21378,10 @@
         "machine_es": "MT187"
       },
       "mega-dimension": {
+        "machine": "tm149",
+        "machine_es": "MT149"
+      },
+      "legends-za": {
         "machine": "tm149",
         "machine_es": "MT149"
       }
@@ -21606,6 +21710,10 @@
         "machine_es": "MT155"
       },
       "mega-dimension": {
+        "machine": "tm160",
+        "machine_es": "MT160"
+      },
+      "legends-za": {
         "machine": "tm160",
         "machine_es": "MT160"
       }
@@ -25347,6 +25455,10 @@
       "mega-dimension": {
         "machine": "tm128",
         "machine_es": "MT128"
+      },
+      "legends-za": {
+        "machine": "tm128",
+        "machine_es": "MT128"
       }
     }
   },
@@ -25812,6 +25924,10 @@
       "mega-dimension": {
         "machine": "tm131",
         "machine_es": "MT131"
+      },
+      "legends-za": {
+        "machine": "tm131",
+        "machine_es": "MT131"
       }
     }
   },
@@ -25868,6 +25984,10 @@
         "machine_es": "MT184"
       },
       "mega-dimension": {
+        "machine": "tm150",
+        "machine_es": "MT150"
+      },
+      "legends-za": {
         "machine": "tm150",
         "machine_es": "MT150"
       }
@@ -27900,6 +28020,10 @@
       "mega-dimension": {
         "machine": "tm126",
         "machine_es": "MT126"
+      },
+      "legends-za": {
+        "machine": "tm126",
+        "machine_es": "MT126"
       }
     }
   },
@@ -28458,6 +28582,10 @@
       "mega-dimension": {
         "machine": "tm130",
         "machine_es": "MT130"
+      },
+      "legends-za": {
+        "machine": "tm130",
+        "machine_es": "MT130"
       }
     }
   },
@@ -28776,6 +28904,10 @@
     "efectoMovEN": "Inflicts regular damage. Hits twice in one turn.",
     "machinesByGroup": {
       "mega-dimension": {
+        "machine": "tm132",
+        "machine_es": "MT132"
+      },
+      "legends-za": {
         "machine": "tm132",
         "machine_es": "MT132"
       }
@@ -29141,6 +29273,10 @@
     "efectoMovEN": "Inflicts regular damage. Has a chance to raise all of the user’s stats one stage.",
     "machinesByGroup": {
       "mega-dimension": {
+        "machine": "tm119",
+        "machine_es": "MT119"
+      },
+      "legends-za": {
         "machine": "tm119",
         "machine_es": "MT119"
       }
@@ -29917,6 +30053,10 @@
       "mega-dimension": {
         "machine": "tm137",
         "machine_es": "MT137"
+      },
+      "legends-za": {
+        "machine": "tm137",
+        "machine_es": "MT137"
       }
     }
   },
@@ -30369,6 +30509,10 @@
       "mega-dimension": {
         "machine": "tm114",
         "machine_es": "MT114"
+      },
+      "legends-za": {
+        "machine": "tm114",
+        "machine_es": "MT114"
       }
     }
   },
@@ -30504,6 +30648,10 @@
       "mega-dimension": {
         "machine": "tm113",
         "machine_es": "MT113"
+      },
+      "legends-za": {
+        "machine": "tm113",
+        "machine_es": "MT113"
       }
     }
   },
@@ -30560,6 +30708,10 @@
         "machine_es": "MT13"
       },
       "mega-dimension": {
+        "machine": "tm112",
+        "machine_es": "MT112"
+      },
+      "legends-za": {
         "machine": "tm112",
         "machine_es": "MT112"
       }
@@ -31248,6 +31400,10 @@
       "mega-dimension": {
         "machine": "tm148",
         "machine_es": "MT148"
+      },
+      "legends-za": {
+        "machine": "tm148",
+        "machine_es": "MT148"
       }
     }
   },
@@ -31559,6 +31715,10 @@
     "efectoMovEN": "Inflicts regular damage, then switches the target out for another of its trainer’s Pokémon, selected at random. If the target is under the effect of Ingrain or Suction Cups, or it has a Substitute, or its Trainer has no more usable Pokémon, it will not be switched out. If the target is a wild Pokémon, the battle ends instead.",
     "machinesByGroup": {
       "mega-dimension": {
+        "machine": "tm129",
+        "machine_es": "MT129"
+      },
+      "legends-za": {
         "machine": "tm129",
         "machine_es": "MT129"
       }
@@ -32491,6 +32651,10 @@
       "mega-dimension": {
         "machine": "tm138",
         "machine_es": "MT138"
+      },
+      "legends-za": {
+        "machine": "tm138",
+        "machine_es": "MT138"
       }
     }
   },
@@ -32901,6 +33065,10 @@
     "efectoMovEN": "Inflicts regular damage. Hits twice in one turn.",
     "machinesByGroup": {
       "mega-dimension": {
+        "machine": "tm135",
+        "machine_es": "MT135"
+      },
+      "legends-za": {
         "machine": "tm135",
         "machine_es": "MT135"
       }
@@ -39034,6 +39202,10 @@
       "mega-dimension": {
         "machine": "tm142",
         "machine_es": "MT142"
+      },
+      "legends-za": {
+        "machine": "tm142",
+        "machine_es": "MT142"
       }
     }
   },
@@ -39480,6 +39652,10 @@
         "machine_es": "MT190"
       },
       "mega-dimension": {
+        "machine": "tm152",
+        "machine_es": "MT152"
+      },
+      "legends-za": {
         "machine": "tm152",
         "machine_es": "MT152"
       }
@@ -41262,6 +41438,10 @@
         "machine_es": "MT63"
       },
       "mega-dimension": {
+        "machine": "tm124",
+        "machine_es": "MT124"
+      },
+      "legends-za": {
         "machine": "tm124",
         "machine_es": "MT124"
       }
@@ -45379,6 +45559,10 @@
       "mega-dimension": {
         "machine": "tm157",
         "machine_es": "MT157"
+      },
+      "legends-za": {
+        "machine": "tm157",
+        "machine_es": "MT157"
       }
     }
   },
@@ -45540,6 +45724,10 @@
       "mega-dimension": {
         "machine": "tm143",
         "machine_es": "MT143"
+      },
+      "legends-za": {
+        "machine": "tm143",
+        "machine_es": "MT143"
       }
     }
   },
@@ -45596,6 +45784,10 @@
         "machine_es": "MT220"
       },
       "mega-dimension": {
+        "machine": "tm156",
+        "machine_es": "MT156"
+      },
+      "legends-za": {
         "machine": "tm156",
         "machine_es": "MT156"
       }
@@ -46284,6 +46476,10 @@
       "mega-dimension": {
         "machine": "tm144",
         "machine_es": "MT144"
+      },
+      "legends-za": {
+        "machine": "tm144",
+        "machine_es": "MT144"
       }
     }
   },
@@ -46346,6 +46542,10 @@
       "mega-dimension": {
         "machine": "tm134",
         "machine_es": "MT134"
+      },
+      "legends-za": {
+        "machine": "tm134",
+        "machine_es": "MT134"
       }
     }
   },
@@ -46402,6 +46602,10 @@
         "machine_es": "MT215"
       },
       "mega-dimension": {
+        "machine": "tm136",
+        "machine_es": "MT136"
+      },
+      "legends-za": {
         "machine": "tm136",
         "machine_es": "MT136"
       }
@@ -49595,6 +49799,10 @@
       "mega-dimension": {
         "machine": "tm115",
         "machine_es": "MT115"
+      },
+      "legends-za": {
+        "machine": "tm115",
+        "machine_es": "MT115"
       }
     }
   },
@@ -49647,6 +49855,10 @@
         "machine_es": "MT22"
       },
       "mega-dimension": {
+        "machine": "tm110",
+        "machine_es": "MT110"
+      },
+      "legends-za": {
         "machine": "tm110",
         "machine_es": "MT110"
       }
@@ -51197,6 +51409,51 @@
     "pp": 5,
     "descES": "-",
     "descEN": "The user pours toxins into the target by wrapping them in a toxic, corrosive chain. This may also leave the target badly poisoned.",
+    "efectoMovEN": "-",
+    "machinesByGroup": {}
+  },
+  "nihil-light": {
+    "id": 920,
+    "display": "Luz Devastadora",
+    "type": "dragon",
+    "damage_class": "special",
+    "isContact": false,
+    "reflejaMantoEspejo": true,
+    "elegiblePorMetronomo": true,
+    "bloquedByProtect": true,
+    "reflejaEspejoMagico": false,
+    "afectadoPorRobo": false,
+    "isSoundMove": false,
+    "isWindMove": false,
+    "isBulletMove": false,
+    "traspasaSustituto": false,
+    "isBiteMove": false,
+    "isPulseMove": false,
+    "isPunchMove": false,
+    "isSharpMove": false,
+    "isDanceMove": false,
+    "isDefrostMove": false,
+    "inmuneACopion": false,
+    "inmuneAOtraVez": false,
+    "inmuneAMandato": false,
+    "inmuneAYoPrimero": false,
+    "inmuneAMimetico": false,
+    "afectadoPorGravedad": false,
+    "afectadoPorAnticuracion": false,
+    "duplicaPorReduccion": false,
+    "inmuneAEsquema": false,
+    "noElegiblePorSonambulo": false,
+    "afectadoPorRocaDelRey": true,
+    "power": 100,
+    "accuracy": 100,
+    "hasSecondaryEffect": false,
+    "priorityLevel": 0,
+    "indiceCritico": null,
+    "blancoMov": "all-opponents",
+    "generation": "generation-ix",
+    "pp": 10,
+    "descES": "Desata una poderosa luz que ignora todas las leyes de la naturaleza. Puede golpear a Pokémon de tipo Hada e ignorar los cambios en las características del rival.",
+    "descEN": "The user attacks by unleashing a powerful light that defies all laws of nature, striking even Fairy types and ignoring any stat changes affecting its targets.",
     "efectoMovEN": "-",
     "machinesByGroup": {}
   },

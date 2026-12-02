@@ -159,6 +159,10 @@
     "mega-dimension": {
       "machine": "tm145",
       "machine_es": "MT145"
+    },
+    "legends-za": {
+      "machine": "tm145",
+      "machine_es": "MT145"
     }
   },
   "mega-kick": {
@@ -361,6 +365,10 @@
       "machine_es": "MT57"
     },
     "mega-dimension": {
+      "machine": "tm116",
+      "machine_es": "MT116"
+    },
+    "legends-za": {
       "machine": "tm116",
       "machine_es": "MT116"
     }
@@ -2623,6 +2631,10 @@
     "mega-dimension": {
       "machine": "tm109",
       "machine_es": "MT109"
+    },
+    "legends-za": {
+      "machine": "tm109",
+      "machine_es": "MT109"
     }
   },
   "solar-blade": {
@@ -2643,6 +2655,10 @@
       "machine_es": "MT190"
     },
     "mega-dimension": {
+      "machine": "tm152",
+      "machine_es": "MT152"
+    },
+    "legends-za": {
       "machine": "tm152",
       "machine_es": "MT152"
     }
@@ -4479,6 +4495,10 @@
     "mega-dimension": {
       "machine": "tm154",
       "machine_es": "MT154"
+    },
+    "legends-za": {
+      "machine": "tm154",
+      "machine_es": "MT154"
     }
   },
   "return": {
@@ -4591,6 +4611,10 @@
       "machine_es": "DT19"
     },
     "mega-dimension": {
+      "machine": "tm147",
+      "machine_es": "MT147"
+    },
+    "legends-za": {
       "machine": "tm147",
       "machine_es": "MT147"
     }
@@ -4743,6 +4767,10 @@
       "machine_es": "MT188"
     },
     "mega-dimension": {
+      "machine": "tm148",
+      "machine_es": "MT148"
+    },
+    "legends-za": {
       "machine": "tm148",
       "machine_es": "MT148"
     }
@@ -4923,6 +4951,10 @@
       "machine_es": "MT31"
     },
     "mega-dimension": {
+      "machine": "tm125",
+      "machine_es": "MT125"
+    },
+    "legends-za": {
       "machine": "tm125",
       "machine_es": "MT125"
     }
@@ -5277,6 +5309,10 @@
       "machine_es": "MT87"
     },
     "mega-dimension": {
+      "machine": "tm139",
+      "machine_es": "MT139"
+    },
+    "legends-za": {
       "machine": "tm139",
       "machine_es": "MT139"
     }
@@ -5933,6 +5969,10 @@
     "mega-dimension": {
       "machine": "tm146",
       "machine_es": "MT146"
+    },
+    "legends-za": {
+      "machine": "tm146",
+      "machine_es": "MT146"
     }
   },
   "defense-curl": {
@@ -6089,6 +6129,10 @@
     "mega-dimension": {
       "machine": "tm121",
       "machine_es": "MT121"
+    },
+    "legends-za": {
+      "machine": "tm121",
+      "machine_es": "MT121"
     }
   },
   "dream-eater": {
@@ -6159,6 +6203,10 @@
     "mega-dimension": {
       "machine": "tm127",
       "machine_es": "MT127"
+    },
+    "legends-za": {
+      "machine": "tm127",
+      "machine_es": "MT127"
     }
   },
   "revenge": {
@@ -6185,6 +6233,10 @@
       "machine_es": "MT43"
     },
     "mega-dimension": {
+      "machine": "tm153",
+      "machine_es": "MT153"
+    },
+    "legends-za": {
       "machine": "tm153",
       "machine_es": "MT153"
     }
@@ -6267,6 +6319,10 @@
       "machine_es": "MT38"
     },
     "mega-dimension": {
+      "machine": "tm114",
+      "machine_es": "MT114"
+    },
+    "legends-za": {
       "machine": "tm114",
       "machine_es": "MT114"
     }
@@ -6473,6 +6529,10 @@
       "machine_es": "MT39"
     },
     "mega-dimension": {
+      "machine": "tm113",
+      "machine_es": "MT113"
+    },
+    "legends-za": {
       "machine": "tm113",
       "machine_es": "MT113"
     }
@@ -6873,6 +6933,10 @@
     "mega-dimension": {
       "machine": "tm149",
       "machine_es": "MT149"
+    },
+    "legends-za": {
+      "machine": "tm149",
+      "machine_es": "MT149"
     }
   },
   "focus-blast": {
@@ -7049,6 +7113,10 @@
       "machine_es": "MT57"
     },
     "mega-dimension": {
+      "machine": "tm122",
+      "machine_es": "MT122"
+    },
+    "legends-za": {
       "machine": "tm122",
       "machine_es": "MT122"
     }
@@ -7263,6 +7331,10 @@
     "mega-dimension": {
       "machine": "tm130",
       "machine_es": "MT130"
+    },
+    "legends-za": {
+      "machine": "tm130",
+      "machine_es": "MT130"
     }
   },
   "payback": {
@@ -7413,6 +7485,10 @@
     "mega-dimension": {
       "machine": "tm131",
       "machine_es": "MT131"
+    },
+    "legends-za": {
+      "machine": "tm131",
+      "machine_es": "MT131"
     }
   },
   "quash": {
@@ -7477,6 +7553,10 @@
       "machine_es": "MT62"
     },
     "mega-dimension": {
+      "machine": "tm117",
+      "machine_es": "MT117"
+    },
+    "legends-za": {
       "machine": "tm117",
       "machine_es": "MT117"
     }
@@ -8191,6 +8271,10 @@
       "machine_es": "MT79"
     },
     "mega-dimension": {
+      "machine": "tm138",
+      "machine_es": "MT138"
+    },
+    "legends-za": {
       "machine": "tm138",
       "machine_es": "MT138"
     }
@@ -8973,6 +9057,10 @@
     "mega-dimension": {
       "machine": "tm133",
       "machine_es": "MT133"
+    },
+    "legends-za": {
+      "machine": "tm133",
+      "machine_es": "MT133"
     }
   },
   "hyper-voice": {
@@ -9013,6 +9101,10 @@
       "machine_es": "MT209"
     },
     "mega-dimension": {
+      "machine": "tm140",
+      "machine_es": "MT140"
+    },
+    "legends-za": {
       "machine": "tm140",
       "machine_es": "MT140"
     }
@@ -9125,6 +9217,10 @@
       "machine_es": "MT71"
     },
     "mega-dimension": {
+      "machine": "tm128",
+      "machine_es": "MT128"
+    },
+    "legends-za": {
       "machine": "tm128",
       "machine_es": "MT128"
     }
@@ -9429,6 +9525,10 @@
     "mega-dimension": {
       "machine": "tm124",
       "machine_es": "MT124"
+    },
+    "legends-za": {
+      "machine": "tm124",
+      "machine_es": "MT124"
     }
   },
   "liquidation": {
@@ -9475,6 +9575,10 @@
     "mega-dimension": {
       "machine": "tm112",
       "machine_es": "MT112"
+    },
+    "legends-za": {
+      "machine": "tm112",
+      "machine_es": "MT112"
     }
   },
   "psybeam": {
@@ -9503,6 +9607,10 @@
     "mega-dimension": {
       "machine": "tm115",
       "machine_es": "MT115"
+    },
+    "legends-za": {
+      "machine": "tm115",
+      "machine_es": "MT115"
     }
   },
   "pounce": {
@@ -9517,6 +9625,10 @@
       "machine_es": "MT22"
     },
     "mega-dimension": {
+      "machine": "tm110",
+      "machine_es": "MT110"
+    },
+    "legends-za": {
       "machine": "tm110",
       "machine_es": "MT110"
     }
@@ -9617,6 +9729,10 @@
     "mega-dimension": {
       "machine": "tm158",
       "machine_es": "MT158"
+    },
+    "legends-za": {
+      "machine": "tm158",
+      "machine_es": "MT158"
     }
   },
   "hydro-cannon": {
@@ -9629,6 +9745,10 @@
       "machine_es": "MT154"
     },
     "mega-dimension": {
+      "machine": "tm159",
+      "machine_es": "MT159"
+    },
+    "legends-za": {
       "machine": "tm159",
       "machine_es": "MT159"
     }
@@ -9645,6 +9765,10 @@
     "mega-dimension": {
       "machine": "tm160",
       "machine_es": "MT160"
+    },
+    "legends-za": {
+      "machine": "tm160",
+      "machine_es": "MT160"
     }
   },
   "steel-beam": {
@@ -9657,6 +9781,10 @@
       "machine_es": "MT170"
     },
     "mega-dimension": {
+      "machine": "tm157",
+      "machine_es": "MT157"
+    },
+    "legends-za": {
       "machine": "tm157",
       "machine_es": "MT157"
     }
@@ -9775,6 +9903,10 @@
     "mega-dimension": {
       "machine": "tm150",
       "machine_es": "MT150"
+    },
+    "legends-za": {
+      "machine": "tm150",
+      "machine_es": "MT150"
     }
   },
   "lunge": {
@@ -9859,6 +9991,10 @@
     "mega-dimension": {
       "machine": "tm134",
       "machine_es": "MT134"
+    },
+    "legends-za": {
+      "machine": "tm134",
+      "machine_es": "MT134"
     }
   },
   "lash-out": {
@@ -9885,6 +10021,10 @@
       "machine_es": "MT200"
     },
     "mega-dimension": {
+      "machine": "tm143",
+      "machine_es": "MT143"
+    },
+    "legends-za": {
       "machine": "tm143",
       "machine_es": "MT143"
     }
@@ -9965,6 +10105,10 @@
     "mega-dimension": {
       "machine": "tm144",
       "machine_es": "MT144"
+    },
+    "legends-za": {
+      "machine": "tm144",
+      "machine_es": "MT144"
     }
   },
   "coaching": {
@@ -9987,6 +10131,10 @@
       "machine_es": "MT215"
     },
     "mega-dimension": {
+      "machine": "tm136",
+      "machine_es": "MT136"
+    },
+    "legends-za": {
       "machine": "tm136",
       "machine_es": "MT136"
     }
@@ -10031,6 +10179,10 @@
       "machine_es": "MT220"
     },
     "mega-dimension": {
+      "machine": "tm156",
+      "machine_es": "MT156"
+    },
+    "legends-za": {
       "machine": "tm156",
       "machine_es": "MT156"
     }
@@ -10117,10 +10269,18 @@
     "mega-dimension": {
       "machine": "tm108",
       "machine_es": "MT108"
+    },
+    "legends-za": {
+      "machine": "tm108",
+      "machine_es": "MT108"
     }
   },
   "sing": {
     "mega-dimension": {
+      "machine": "tm111",
+      "machine_es": "MT111"
+    },
+    "legends-za": {
       "machine": "tm111",
       "machine_es": "MT111"
     }
@@ -10129,10 +10289,18 @@
     "mega-dimension": {
       "machine": "tm118",
       "machine_es": "MT118"
+    },
+    "legends-za": {
+      "machine": "tm118",
+      "machine_es": "MT118"
     }
   },
   "ominous-wind": {
     "mega-dimension": {
+      "machine": "tm119",
+      "machine_es": "MT119"
+    },
+    "legends-za": {
       "machine": "tm119",
       "machine_es": "MT119"
     }
@@ -10141,10 +10309,18 @@
     "mega-dimension": {
       "machine": "tm120",
       "machine_es": "MT120"
+    },
+    "legends-za": {
+      "machine": "tm120",
+      "machine_es": "MT120"
     }
   },
   "poison-fang": {
     "mega-dimension": {
+      "machine": "tm123",
+      "machine_es": "MT123"
+    },
+    "legends-za": {
       "machine": "tm123",
       "machine_es": "MT123"
     }
@@ -10153,10 +10329,18 @@
     "mega-dimension": {
       "machine": "tm126",
       "machine_es": "MT126"
+    },
+    "legends-za": {
+      "machine": "tm126",
+      "machine_es": "MT126"
     }
   },
   "circle-throw": {
     "mega-dimension": {
+      "machine": "tm129",
+      "machine_es": "MT129"
+    },
+    "legends-za": {
       "machine": "tm129",
       "machine_es": "MT129"
     }
@@ -10165,10 +10349,18 @@
     "mega-dimension": {
       "machine": "tm132",
       "machine_es": "MT132"
+    },
+    "legends-za": {
+      "machine": "tm132",
+      "machine_es": "MT132"
     }
   },
   "dual-chop": {
     "mega-dimension": {
+      "machine": "tm135",
+      "machine_es": "MT135"
+    },
+    "legends-za": {
       "machine": "tm135",
       "machine_es": "MT135"
     }
@@ -10177,10 +10369,18 @@
     "mega-dimension": {
       "machine": "tm137",
       "machine_es": "MT137"
+    },
+    "legends-za": {
+      "machine": "tm137",
+      "machine_es": "MT137"
     }
   },
   "fake-out": {
     "mega-dimension": {
+      "machine": "tm141",
+      "machine_es": "MT141"
+    },
+    "legends-za": {
       "machine": "tm141",
       "machine_es": "MT141"
     }
@@ -10189,16 +10389,28 @@
     "mega-dimension": {
       "machine": "tm142",
       "machine_es": "MT142"
+    },
+    "legends-za": {
+      "machine": "tm142",
+      "machine_es": "MT142"
     }
   },
   "petal-dance": {
     "mega-dimension": {
       "machine": "tm151",
       "machine_es": "MT151"
+    },
+    "legends-za": {
+      "machine": "tm151",
+      "machine_es": "MT151"
     }
   },
   "sheer-cold": {
     "mega-dimension": {
+      "machine": "tm155",
+      "machine_es": "MT155"
+    },
+    "legends-za": {
       "machine": "tm155",
       "machine_es": "MT155"
     }
