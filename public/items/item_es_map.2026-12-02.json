@@ -6820,7 +6820,7 @@
     "display": null,
     "category": "unused",
     "attributes": [],
-    "descES": "Este aparato permite recibir vídeos holográficos y visualizarlos en cualquier momento.",
+    "descES": "Piedra enigmática.",
     "descEN": "A rare stone.",
     "efectoItemEN": "Unknown. Currently unused."
   },
@@ -19246,11 +19246,11 @@
   },
   "roto-stick": {
     "id": 2100,
-    "display": null,
+    "display": "Paloselfi Rotom",
     "category": "gameplay",
     "attributes": [],
-    "descES": null,
-    "descEN": null,
+    "descES": "Un palo en el que se puede montar el SmartRotom. Permite sacar fotos desde una distancia mayor en el modo selfi.",
+    "descEN": "A stick to rest a Rotom Phone on. It allows you to take selfies from a little bit farther away than you could on your own.",
     "efectoItemEN": null
   },
   "teal-style-card": {
@@ -19408,11 +19408,11 @@
   },
   "fresh-start-mochi": {
     "id": 2118,
-    "display": null,
+    "display": "Mochi Reinicio",
     "category": "vitamins",
     "attributes": [],
-    "descES": null,
-    "descEN": null,
+    "descES": "La masa de este mochi está preparada con bayas. Restablece todos los puntos de base de un Pokémon.",
+    "descEN": "A mochi cake with Berries kneaded into its dough. It causes a Pokémon to lose all its base points.",
     "efectoItemEN": null
   },
   "ekans-fang": {
@@ -20856,8 +20856,8 @@
     "display": null,
     "category": "pp-recovery",
     "attributes": [],
-    "descES": null,
-    "descEN": null,
+    "descES": "Restablece PP a un Pokémon si se le da de comer. Si se la come un Pokémon salvaje, entorpecerá sus sentidos.",
+    "descEN": "A Berry that can be fed to a Pokémon to restore its PP. If a wild Pokémon eats one of these Berries, that Pokémon’s reactions will be dulled.",
     "efectoItemEN": null
   }
 }
